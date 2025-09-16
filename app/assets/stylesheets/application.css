@@ -13,3 +13,194 @@
  *= require_tree .
  *= require_self
  */
+
+
+.todo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.todo-heading {
+  font-size: 48px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.todo-table {
+  border-collapse: collapse;
+  width: 60%;
+  text-align: center;
+  background: #f9f9f9;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.todo-table th, .todo-table td {
+  padding: 12px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.todo-table th {
+  background-color: #679cb1;
+  color: white;
+  font-size: 18px;
+}
+
+.btn {
+  padding: 6px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+}
+
+.edit-btn {
+  background-color: #2196F3;
+}
+
+.delete-btn {
+  background-color: #f44336;
+}
+
+.new-btn {
+  display: inline-block;
+  margin: 15px 0 25px 0; 
+  background-color: #679cb1;
+  padding: 8px 14px;
+  border-radius: 4px;
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.new-btn:hover {
+  opacity: 0.85;
+  background-color: #8edaf8;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.8;
+  transition: 0.3s;
+}
+
+
+.actions {
+    display: flex;
+
+}
+
+
+.completeField{
+    margin-bottom: 20px;
+}
+
+
+
+.pHeading{
+    text-align: center;
+}
+
+.pFooter{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40px;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.form-container h1 {
+  font-size: 36px;
+  margin-bottom: 25px;
+  color: #333;
+  text-align: center;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.field label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #555;
+}
+
+.field input[type="text"],
+.field input[type="checkbox"] {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.field input[type="checkbox"] {
+  width: auto;
+  margin-top: 8px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.actions input[type="submit"] {
+  padding: 10px 20px;
+  background-color: #679cb1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.actions input[type="submit"]:hover {
+  background-color: #8edaf8;
+  opacity: 0.9;
+}
+
+#error_explanation {
+  background-color: #ffe6e6;
+  color: #a94442;
+  padding: 15px 20px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  width: 400px;
+  text-align: left;
+  border: 1px solid #f5c6cb;
+}
+
+#error_explanation h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+
+
+.show{
+    font-size: 30px;
+}
